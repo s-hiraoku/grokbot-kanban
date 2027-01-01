@@ -32,7 +32,7 @@
     "@electric-sql/pglite": "^0.3.11",
     "@playwright/test": "^1.56.1",
     "@tailwindcss/postcss": "^4.3.3",
-    "@types/node": "^22.18.8",
+    "@types/node": "^26.0.0",
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "postcss": "^8.5.28",
